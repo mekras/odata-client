@@ -1,5 +1,13 @@
 # [OData](http://www.odata.org/documentation/) client
 
+## Maintenance status
+
+This project is no longer maintained and is archived for historical reference.
+No further updates or fixes, including security fixes, are planned.
+Compatibility with current PHP versions and dependencies has not been verified.
+The documentation and examples below describe the historical version.
+
+
 [![Latest Stable Version](https://poser.pugx.org/mekras/odata-client/v/stable.png)](https://packagist.org/packages/mekras/odata-client)
 [![License](https://poser.pugx.org/mekras/odata-client/license.png)](https://packagist.org/packages/mekras/odata-client)
 [![Build Status](https://travis-ci.org/mekras/odata-client.svg?branch=master)](https://travis-ci.org/mekras/odata-client)
